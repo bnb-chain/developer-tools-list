@@ -2350,5 +2350,16 @@
     "groupTitle": "",
     "chains": "bsc",
     "tags": "Defi,AI"
+  },
+  {
+    "category": "Decentralized Identity/Social Graph",
+    "groupTitle": "",
+    "name": "MARCO Connect",
+    "logo": "https://marco.melega.ai/brand/marco-logo-canonical.png",
+    "desc": "MARCO Connect adds wallet connection and MARCO Passport identity to participating websites.",
+    "website": "https://marco.melega.ai/build/guide",
+    "annotations": "email: marco@melega.ai, company: AMAAR ONE LTD. Draft: Connect SDK support for BNB Smart Chain is pending verification.",
+    "chains": "bsc",
+    "tags": "DeSoc,Defi"
   }
 ]
