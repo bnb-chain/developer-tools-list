@@ -2356,9 +2356,9 @@
     "groupTitle": "",
     "name": "MARCO Connect",
     "logo": "https://marco.melega.ai/brand/marco-logo-canonical.png",
-    "desc": "MARCO Connect is an embeddable SDK for BNB Smart Chain applications that manages wallet sessions, discovers or creates a MARCO Passport, exposes readonly identity and M-Credits state, and emits stable lifecycle events for application integrations.",
-    "website": "https://marco.melega.ai/build/docs",
-    "annotations": "email: marco@melega.ai, company: Melega",
+    "desc": "MARCO Connect adds wallet connection and MARCO Passport identity to participating websites.",
+    "website": "https://marco.melega.ai/build/guide",
+    "annotations": "email: marco@melega.ai, company: AMAAR ONE LTD. Draft: Connect SDK support for BNB Smart Chain is pending verification.",
     "chains": "bsc",
     "tags": "DeSoc,Defi"
   }
