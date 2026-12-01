@@ -2153,6 +2153,18 @@
     "tags": "Defi"
   },
   {
+    "category": "Wallets",
+    "groupTitle": "",
+    "name": "Vexo Wallet",
+    "logo": "https://vexowallet.com/assets/images/vexo-mark.svg",
+    "desc": "Free non-custodial, stablecoin-first wallet. Send USDT and USDC gasless on BNB Smart Chain (BEP-20) and 22 other networks; keys stay on the device and transactions are signed locally. Swap, bridge, payments, batch transfers and a Web3 browser. No sign-up, no KYC.",
+    "website": "https://vexowallet.com",
+    "annotations": "email: asmith@vexo.llc, company: Vexo LLC",
+    "isSupportStaking": false,
+    "chains": "bsc",
+    "tags": "All"
+  },
+  {
     "category": "Token Approval Tools",
     "groupTitle": "",
     "name": "BscScan",
