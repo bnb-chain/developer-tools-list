@@ -2350,5 +2350,14 @@
     "groupTitle": "",
     "chains": "bsc",
     "tags": "Defi,AI"
+  },
+  {
+    "category": "Token Approval Tools",
+    "groupTitle": "",
+    "name": "NexoraScope",
+    "desc": "NexoraScope is a free multi-chain smart contract and wallet scanner. Check public wallet addresses and token contracts on BNB Chain, Ethereum, and Base. Review available token risk indicators, contract permissions, source verification metadata, and wallet token approval data. No wallet connection required.",
+    "website": "https://nexorascope.xyz",
+    "chains": "bsc",
+    "tags": "Defi"
   }
 ]
