@@ -2223,6 +2223,17 @@
    "tags": "Data, Infra, API"
   },
   {
+    "category": "Blockchain Access",
+    "groupTitle": "Data APIs Real-time and Indexed",
+    "name": "CoinStats API",
+    "logo": "https://coinstats.app/images/presskit/coinstats_circle_logo.svg",
+    "desc": "REST API for BNB Smart Chain wallet balances, transaction history and DeFi positions (connection ID: binancesmartchain), plus crypto prices and market data from 200+ exchanges. Free tier: 20,000 credits per month.",
+    "website": "https://coinstats.app/api?utm_source=bnbchain&utm_medium=ecosystem_listing",
+    "annotations": "email: api.support@coinstats.app, company: CoinStats",
+    "chains": "bsc",
+    "tags": "All"
+  },
+  {
     "category": "Decentralized Identity/Social Graph",
     "groupTitle": "",
     "name": "Anima",
