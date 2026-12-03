@@ -2350,5 +2350,25 @@
     "groupTitle": "",
     "chains": "bsc",
     "tags": "Defi,AI"
+  },
+  {
+    "category": "DeFi Development",
+    "groupTitle": "Aggregator",
+    "name": "SODAX",
+    "desc": "Cross-network execution and liquidity system. Apps call the SODAX API for intent-based trades, lending, and asset transfers between BNB Smart Chain and 20+ other networks. A permissioned solver within the SODAX system fills each intent, and the SODAX money market lets users supply and borrow with collateral from any connected network. Builders call the SODAX API at api.sodax.com (free API key at portal.sodax.com) or use the open-source TypeScript packages (@sodax/sdk) and @sodax/dapp-kit React hooks. Docs: https://docs.sodax.com",
+    "website": "https://www.sodax.com",
+    "logo": "https://marketing.sodax.com/images/SODA-token/soda-token.svg",
+    "chains": "bsc",
+    "tags": "DeFi"
+  },
+  {
+    "category": "AI Toolings",
+    "groupTitle": "Infra Service",
+    "name": "SODAX MCP",
+    "desc": "Remote MCP server (https://mcp.sodax.com/mcp) that gives AI coding agents live access to SODAX: supported networks and tokens, trade quotes, money market data, intent status, and the SODAX docs, so agents can build BNB Smart Chain and cross-network integrations with current data.",
+    "website": "https://mcp.sodax.com",
+    "logo": "https://marketing.sodax.com/images/SODA-token/soda-token.svg",
+    "chains": "bsc",
+    "tags": "DeFi,AI"
   }
 ]
