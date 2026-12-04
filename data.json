@@ -1688,7 +1688,7 @@
     "website": "https://www.element.market/bsc",
     "chains": "bsc,opbnb",
     "tags": "Game,Defi"
-  },
+  }, { "category": "NFT Marketplace", "groupTitle": "", "name": "AETHRION", "logo": "https://raw.githubusercontent.com/prasadreddys/developer-tools-list/add-aethrion/aethrion-icon-400.png", "desc": "Genesis NFT and token ecosystem on BNB Smart Chain Mainnet. 50,000 NFTs: 333 free Genesis Passes (one per wallet) and 49,667 Standard NFTs at 0.002 BNB. $AETHR fixed supply 1,000,000,000. Presale and public sale claims, 10% BNB referrals, marketplace with 2.5% fee.", "website": "https://aethrion.pages.dev", "annotations": "email: v15099261@gmail.com, company: AETHRION", "chains": "bsc", "tags": "All" },
   {
     "category": "Payment Gateway",
     "groupTitle": "",
