@@ -94,6 +94,16 @@
     "tags": "Game,Defi"
   },
   {
+  "category": "Blockchain Access",
+  "groupTitle": "Block Explorers",
+  "name": "iChatGo",
+  "desc": "Multi-chain explorer with BNB Smart Chain support.",
+  "website": "https://www.ichatgo.ai/en/explorer/bsc",
+  "annotations": "email: contact@ichatgo.ai, company: Hong Kong Data Infinity Technology Co., Limited",
+  "chains": "bsc",
+  "tags": "AI"
+  },
+  {
     "category": "Blockchain Access",
     "groupTitle": "Block Explorers",
     "name": "Binplorer",
