@@ -1754,6 +1754,17 @@
     "tags": "Defi"
   },
   {
+    "category": "Payment Gateway",
+    "groupTitle": "",
+    "name": "Paymos",
+    "logo": "https://paymos.io/img/logo-organization-512.png",
+    "desc": "Paymos is a B2B stablecoin payment gateway supporting USDT and USDC on BNB Smart Chain (BEP20) and 12 other mainnet networks. Features hosted checkout, POS Terminal, Telegram bot payments, HMAC-SHA256 REST API, 8 official server SDKs, an MCP server, and 16 ready-made CMS/billing plugins at a 1.0% flat fee.",
+    "website": "https://paymos.io",
+    "annotations": "email: alex@paymos.io, company: Paymos",
+    "chains": "bsc",
+    "tags": "Defi"
+  },
+  {
     "category": "Security Audit",
     "groupTitle": "",
     "name": "CertiK",
