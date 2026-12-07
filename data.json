@@ -2350,5 +2350,16 @@
     "groupTitle": "",
     "chains": "bsc",
     "tags": "Defi,AI"
+  },
+  {
+    "category": "Analytics & Dashboards",
+    "groupTitle": "",
+    "name": "DexTrading",
+    "logo": "https://dextrading.com/dextrading-logo.svg",
+    "desc": "On-chain analytics and copy trading for BNB Chain and other chains: ranks wallets by their real results (profit taken, profit with unsold coins counted, win rate, hold time), shows what proven wallets buy and sell on token pages with security checks, and lets users copy one trader or a group of traders that must agree. Free, in 25 languages, with a read-only MCP server for AI assistants and an on-chain Trader Resume NFT on BNB Smart Chain (0xa2ce68fced32db6ab143ffe0b9d23e9b84c143a7).",
+    "website": "https://dextrading.com",
+    "annotations": "email: business@dextrading.com, company: DexTrading",
+    "chains": "bsc",
+    "tags": "Defi,AI"
   }
 ]
