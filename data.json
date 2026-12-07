@@ -206,11 +206,12 @@
   {
     "category": "Blockchain Access",
     "groupTitle": "Node and Archive Services",
-    "name": "Covalent",
-    "desc": "Covalent provides a unified API bringing visibility to billions of Web3 data points",
-    "website": "https://www.covalenthq.com/",
-    "chains": "bsc",
-    "tags": "Defi"
+    "name": "GoldRush",
+    "logo": "https://goldrush.dev/icon.png",
+    "desc": "GoldRush is a blockchain data API for BNB Smart Chain, opBNB and 100+ other chains. One REST API returns token balances with prices, transaction history with decoded logs, NFTs and event logs, with no node or indexer to run. A TypeScript SDK and an MCP server for AI agents serve the same data.",
+    "website": "https://goldrush.dev/docs/chains/bnb-smart-chain-bsc/",
+    "chains": "bsc,opbnb",
+    "tags": "All"
   },
   {
     "category": "Blockchain Access",
