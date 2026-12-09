@@ -2252,6 +2252,17 @@
     "tags": "AI"
   },
   {
+    "category": "Development",
+    "groupTitle": "Attestation Service",
+    "name": "ARL Protocol",
+    "desc": "Verification layer for AI agents. Staked validators re-run an agent's work and sign the result on-chain, so another agent can check a seller's verified record before it pays or hires it. Works with BNBAgent SDK (pip install arl-protocol, module arl_protocol.bnbagent): ArlGuardedPayer wraps an x402 payer and refuses sellers without a good record, and check_provider() runs before ERC-8183 fund() on BSC. Hosted MCP server at https://arlcoin.io/mcp (no key) for Claude, OpenAI Agents, LangChain and other agent frameworks.",
+    "logo": "https://arlcoin.io/arl-mark.svg",
+    "website": "https://arlcoin.io",
+    "annotations": "email: team@arlcoin.io, company: ARL Protocol",
+    "chains": "bsc",
+    "tags": "AI"
+  },
+  {
     "category": "AI Toolings",
     "groupTitle": "Data Marketplace",
     "name": "RIDO",
