@@ -2350,5 +2350,15 @@
     "groupTitle": "",
     "chains": "bsc",
     "tags": "Defi,AI"
+  },
+  {
+    "category": "Cross-chain Bridges",
+    "groupTitle": "",
+    "name": "AllSwap",
+    "desc": "Non-custodial cross-chain instant swap Partner API v2 and multichain address/Memo validator supporting BNB Smart Chain (BSC) and 46+ blockchains.",
+    "website": "https://allswap.io/",
+    "annotations": "docs: https://allswap.io/docs, validator: https://allswap.io/tools/address-validator",
+    "chains": "bsc",
+    "tags": "Defi"
   }
 ]
