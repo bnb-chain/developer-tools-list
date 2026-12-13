@@ -2271,6 +2271,16 @@
     "tags": "Game,Defi"
   },
   {
+    "category": "Development",
+    "groupTitle": "Compiler",
+    "name": "oksolc",
+    "desc": "oksolc is a provable Solidity compiler written in Zig. Build certificates for selected contracts are checked in Lean against Solidity Spec, a formal model of Solidity, with the goal of showing that the bytecode a team deploys preserves the rules it wrote in Solidity. It compiles through the optimized via-IR pipeline, supports solc 0.8.36 to 0.8.39 as compatibility targets, and compiles independent contracts in parallel.",
+    "website": "https://github.com/okcontract/oksolc",
+    "chains": "bsc,opbnb",
+    "annotations": "email: thiru@okcontract.io, company: OKcontract, new groupTitle: Compiler",
+    "tags": "All"
+  },
+  {
     "category": "Cross-chain Bridges",
     "groupTitle": "",
     "name": "BNB Chain Bridge",
