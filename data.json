@@ -1501,7 +1501,7 @@
     "groupTitle": "Infra Service",
     "name": "QuillShield",
     "logo": "https://ambitious-kindness-505c138052.media.strapiapp.com/image_1_1_9ca0ebdcbf.svg",
-    "desc": "AI-powered Web3 Security for your dApp’s DevSecOps.",
+    "desc": "The AI security auditor for onchain code, from the audit firm QuillAudits. It runs a full audit of a Solidity codebase with proofs of concept, then checks every pull request on GitHub or GitLab.com against that audit.",
     "website": "https://shield.quillaudits.com/",
     "chains": "bsc",
     "tags": "AI"
