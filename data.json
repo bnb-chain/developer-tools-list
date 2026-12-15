@@ -1864,6 +1864,17 @@
     "tags": "ALL"
   },
   {
+    "category": "Security Audit",
+    "groupTitle": "",
+    "name": "Procur3",
+    "logo": "https://procur3.io/media-pack/procur3-icon-40.svg",
+    "desc": "Procur3 is a security procurement marketplace for Web3 teams. A team posts one security scope (smart contract audit, penetration test, formal verification, monitoring and more), vetted security firms submit quotes, and the team compares them and awards the work. A typical request receives around 20 quotes, teams have saved 44.5% on average versus a single direct quote, and awards happen in 48 hours on average. The security firms carry out the work; Procur3 runs the procurement process. Posting a request is free for teams.",
+    "website": "https://procur3.io",
+    "annotations": "email: info@procur3.io, company: Procur3, X: @procur3",
+    "chains": "bsc",
+    "tags": "ALL"
+  },
+  {
     "category": "Decentralized Identity/Social Graph",
     "groupTitle": "",
     "name": "SPACE ID",
