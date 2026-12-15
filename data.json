@@ -2223,6 +2223,17 @@
    "tags": "Data, Infra, API"
   },
   {
+    "category": "Blockchain Access",
+    "groupTitle": "Data APIs Real-time and Indexed",
+    "name": "DexPaprika",
+    "logo": "https://docs.dexpaprika.com/images/brand/dexpaprika-symbol-color-on-light.svg",
+    "desc": "DEX data API for BNB Smart Chain and 30+ other chains: liquidity pools, token prices, swaps, OHLCV candles and technical indicators over REST, live price updates over SSE, and a hosted MCP server for AI agents. The free tier works without an API key. Docs: https://docs.dexpaprika.com",
+    "website": "https://dexpaprika.com",
+    "annotations": "email: support@coinpaprika.com, company: CoinPaprika",
+    "chains": "bsc",
+    "tags": "Defi,AI"
+  },
+  {
     "category": "Decentralized Identity/Social Graph",
     "groupTitle": "",
     "name": "Anima",
