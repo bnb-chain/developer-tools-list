@@ -115,6 +115,17 @@
   {
     "category": "Blockchain Access",
     "groupTitle": "Block Explorers",
+    "name": "Codex Scan",
+    "logo": "https://scan.codex.io/icon.svg",
+    "desc": "Look up BNB Smart Chain transactions, inspect token transfers and check wallet balances.",
+    "website": "https://scan.codex.io/bnb",
+    "chains": "bsc",
+    "annotations": "email: hello@codex.io, company: Codex",
+    "tags": "ALL"
+  },
+  {
+    "category": "Blockchain Access",
+    "groupTitle": "Block Explorers",
     "name": "GreenfieldScan",
     "desc": "",
     "website": "https://greenfieldscan.com/",
