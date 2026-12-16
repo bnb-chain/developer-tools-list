@@ -13,6 +13,17 @@
   {
     "category": "Analytics & Dashboards",
     "groupTitle": "",
+    "name": "NEXTON Receipts",
+    "logo": "data:image/png;base64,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",
+    "desc": "Wallet and exchange support teams can compare a reported native BNB transfer on BNB Smart Chain with the recipient and amount on an order. NEXTON checks the transaction through two public RPC endpoints. Reviewers can reopen JSON records, flag duplicate events and spot conflicting details. BSC Testnet examples stay separate. No wallet connection is required.",
+    "website": "https://nexton-receipts-staging.up.railway.app/bnb",
+    "chains": "bsc",
+    "tags": "All",
+    "annotations": "email: contact@blockwavelabs.io, company: Blockwave Labs, source: https://github.com/minikwave/nxtn-receipts"
+  },
+  {
+    "category": "Analytics & Dashboards",
+    "groupTitle": "",
     "name": "Liteflow",
     "logo": "https://liteflow.mypinata.cloud/ipfs/bafkreifqvrkdxhjfnztol53blwqf7qxzzqu2hoky4fws6ppsjcifwqzh74",
     "desc": "Analyze, Launch, and Scale Web3 Projects",
