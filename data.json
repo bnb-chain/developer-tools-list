@@ -1467,6 +1467,17 @@
   },
   {
     "category": "DeFi Development",
+    "groupTitle": "Aggregator",
+    "name": "Bitpont",
+    "logo": "https://www.bitpont.com/assets/bitpont-mark.svg",
+    "desc": "Bitpont provides a REST API for token swap quotes on BNB Smart Chain (chain ID 56). Its swap interface compares routes from KyberSwap and LI.FI for wallet review.",
+    "website": "https://www.bitpont.com/developers/",
+    "annotations": "email: partnerships@bitpont.com, company: LIMIT SRL",
+    "chains": "bsc",
+    "tags": "Defi"
+  },
+  {
+    "category": "DeFi Development",
     "groupTitle": "Staking",
     "name": "Liteflow",
     "logo": "https://liteflow.mypinata.cloud/ipfs/bafkreifqvrkdxhjfnztol53blwqf7qxzzqu2hoky4fws6ppsjcifwqzh74",
