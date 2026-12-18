@@ -1389,6 +1389,17 @@
   },
   {
     "category": "DeFi Development",
+    "groupTitle": "Data Analytics",
+    "name": "Serialized",
+    "logo": "https://serialized.xyz/favicon.svg",
+    "desc": "Real-time onchain market data API for BNB Smart Chain and 30+ chains: token prices, candles, trades, holders, wallet balances and PnL over REST and live streams, with no indexer to run. Used by trading terminals, bots and wallets.",
+    "website": "https://serialized.xyz",
+    "annotations": "email: hello@serialized.xyz, company: Serialized",
+    "chains": "bsc",
+    "tags": "Data, Infra, API"
+  },
+  {
+    "category": "DeFi Development",
     "groupTitle": "Smart Trading",
     "name": "DexScreener",
     "logo": "",
@@ -1864,6 +1875,17 @@
     "tags": "ALL"
   },
   {
+    "category": "Security Audit",
+    "groupTitle": "",
+    "name": "Serialized Audit",
+    "logo": "https://www.serializedaudit.io/favicon.png",
+    "desc": "Automated token security for BNB Smart Chain and EVM chains: checks any token contract and shows what the owner can still do (mint, blacklist, change fees, pull liquidity, block sells), with the exact reason behind each flag. Used by GMGN, Axiom and FOMO to catch honeypots and rugs before users buy.",
+    "website": "https://serializedaudit.io",
+    "annotations": "email: hello@serialized.xyz, company: Serialized",
+    "chains": "bsc",
+    "tags": "ALL"
+  },
+  {
     "category": "Decentralized Identity/Social Graph",
     "groupTitle": "",
     "name": "SPACE ID",
@@ -2221,6 +2243,17 @@
    "logo": "https://bitquery.io/favicon/logo.svg",
    "chains": "bsc, opBnb, BnB",
    "tags": "Data, Infra, API"
+  },
+  {
+    "category": "Blockchain Access",
+    "groupTitle": "Data APIs Real-time and Indexed",
+    "name": "Serialized",
+    "logo": "https://serialized.xyz/favicon.svg",
+    "desc": "Real-time onchain market data API for BNB Smart Chain and 30+ chains: token prices, candles, trades, holders, wallet balances and PnL over REST and live streams, with no indexer to run. Used by trading terminals, bots and wallets.",
+    "website": "https://serialized.xyz",
+    "annotations": "email: hello@serialized.xyz, company: Serialized",
+    "chains": "bsc",
+    "tags": "Data, Infra, API"
   },
   {
     "category": "Decentralized Identity/Social Graph",
