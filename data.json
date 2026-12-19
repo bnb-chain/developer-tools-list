@@ -1,5 +1,16 @@
 [
   {
+    "category": "Development",
+    "groupTitle": "Token Creation Tools",
+    "name": "SafeGen Innovations",
+    "logo": "https://raw.githubusercontent.com/cac1992/developer-tools-list/safegen-logo/safegen-logo-40.png",
+    "desc": "No-code BEP-20 token creation and wallet-free contract scanning for BNB Smart Chain. Set supply and optional fees or wallet limits before deploying; use the scanner to review reported transfer taxes, owner permissions and liquidity.",
+    "website": "https://safegeninnovations.com/",
+    "annotations": "Contact: safegeninnovations@proton.me; project: SafeGen Innovations. Proposed new Development group: Token Creation Tools. The scanner is free; token creation currently has a deployment fee.",
+    "chains": "bsc",
+    "tags": "DeFi"
+  },
+  {
   "category": "Infrastructure",
   "groupTitle": "MPC Wallets/Multisig",
   "name": "Fystack",
