@@ -1,5 +1,16 @@
 [
   {
+    "category": "Cross-chain Bridges",
+    "groupTitle": "",
+    "name": "VeerSwap",
+    "logo": "https://veerswap.com/favicon-192x192.png",
+    "desc": "Non-custodial cross-chain crypto swap supporting 70+ blockchains and 300+ assets (including BNB/BSC) with no wallet connection, no sign-up, and no ERC-20 token approvals, plus open-source MCP server and multi-chain address/memo validator tools.",
+    "website": "https://veerswap.com/",
+    "annotations": "email: support@veerswap.com",
+    "chains": "bsc",
+    "tags": "Defi"
+  },
+  {
   "category": "Infrastructure",
   "groupTitle": "MPC Wallets/Multisig",
   "name": "Fystack",
