@@ -1754,6 +1754,17 @@
     "tags": "Defi"
   },
   {
+    "category": "Payment Gateway",
+    "groupTitle": "",
+    "name": "ROZO Checkout",
+    "logo": "https://checkout.rozo.ai/assets/img/rozo-logo.svg",
+    "desc": "Use the ROZO Checkout CLI or MCP server to quote OpenRouter invoices, pay with BNB, USDC or USDT on BNB Smart Chain, and track settlement. Users review the quote and send funds from their own wallet.",
+    "website": "https://rozo.ai/",
+    "annotations": "Company: ROZO. Source and support: https://github.com/RozoAI/rozo-checkout-mcp",
+    "chains": "bsc",
+    "tags": "AI"
+  },
+  {
     "category": "Security Audit",
     "groupTitle": "",
     "name": "CertiK",
