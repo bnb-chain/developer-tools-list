@@ -442,6 +442,17 @@
     "tags": "Defi"
   },
   {
+    "category": "Cross-chain Bridges",
+    "groupTitle": "",
+    "name": "VIA Labs",
+    "logo": "https://vialabs.tech/apple-touch-icon.png",
+    "desc": "VIA Labs is a cross-chain messaging protocol that connects EVM and non-EVM blockchains. A contract on BSC or opBNB can use it to send data to, and receive data from, contracts on other chains. Each project deploys and owns its own contracts.",
+    "website": "https://vialabs.tech",
+    "annotations": "email: hello@vialabs.tech, company: VIA Labs",
+    "chains": "bsc,opbnb",
+    "tags": "ALL"
+  },
+  {
     "category": "Browser",
     "groupTitle": "",
     "name": "Opera",
