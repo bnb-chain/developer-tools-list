@@ -1448,6 +1448,17 @@
   },
   {
     "category": "DeFi Development",
+    "groupTitle": "Smart Trading",
+    "name": "Sato Agent",
+    "logo": "https://avatars.githubusercontent.com/u/304106862?s=40&v=4",
+    "desc": "Sato Agent turns any agent into an onchain agent. Swap tokens on BNB Smart Chain from the CLI or MCP within owner-set limits. Compare supported actions with npx -y sato-agent@0.7.2 chains --json before providing funds.",
+    "website": "https://satohub.ai/kit",
+    "chains": "bsc",
+    "tags": "Defi,AI",
+    "annotations": "company: Sato Hub, email: satohub88@gmail.com"
+  },
+  {
+    "category": "DeFi Development",
     "groupTitle": "Social Trading/Bot",
     "name": "Unibot",
     "desc": "The fastest on-chain Trading Terminal and Telegram DEX trading bot.",
