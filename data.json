@@ -2153,6 +2153,18 @@
     "tags": "Defi"
   },
   {
+    "category": "Wallets",
+    "groupTitle": "",
+    "name": "P.CASH Wallet",
+    "logo": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIGZpbGw9Im5vbmUiIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxnIGNsaXAtcGF0aD0idXJsKCNhKSI+PHJlY3Qgd2lkdGg9IjUxMiIgaGVpZ2h0PSI1MTIiIGZpbGw9IiMwMDAiLz48cGF0aCBkPSJtNDUxIDYxaC05OS44MThsMjcuMjMgMjcuMjI1LTcxLjI0OCA3MS40ODloLTE4Ny40djE0OS44NWwxMDEuNjctMTAxLjY2IDY0LjE2MiA2NC4xNSAxMzguMDYtMTM4LjU5IDI3LjMzMyAyNy4zMjl2LTk5LjgwMnoiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJtMjIxLjQ0IDI3OS45OCA2NC4xNjIgNjQuMTQ5IDEyNy40My0xMjcuNDFjMTEuMjkyIDE4LjI4NiAxNy44MDggMzkuODM1IDE3LjgwOCA2Mi45MDUgMCA2Ni4yMjMtNTMuNjk0IDExOS45MS0xMTkuOTMgMTE5LjkxaC0xMTguMTZsLTQ5LjI4NyA0OS40NzFoLTkwLjQ2MWwxNjguNDQtMTY5LjAyeiIgZmlsbD0iI2ZmZiIvPjwvZz48ZGVmcz48Y2xpcFBhdGggaWQ9ImEiPjxyZWN0IHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiByeD0iMzAiIGZpbGw9IiNmZmYiLz48L2NsaXBQYXRoPjwvZGVmcz48L3N2Zz4=",
+    "desc": "P.CASH is an open-source, self-custodial wallet for Android, Windows, macOS and Linux. Send, receive and swap BNB and BEP-20 tokens on BNB Smart Chain. Sign transactions with Ledger or Trezor on all four platforms, or with Tangem on Android.",
+    "website": "https://p.cash/en#MOBILE_APPS",
+    "annotations": "email: i@p.cash, company: PirateCash",
+    "isSupportStaking": false,
+    "chains": "bsc",
+    "tags": "Defi"
+  },
+  {
     "category": "Token Approval Tools",
     "groupTitle": "",
     "name": "BscScan",
