@@ -651,6 +651,17 @@
   },
   {
     "category": "Development",
+    "groupTitle": "IDE",
+    "name": "Solve · Cradle",
+    "logo": "https://cradle.solvelang.com/logo.svg",
+    "desc": "A compiler and browser IDE for smart contracts. Write a contract once in CradleScript and Cradle produces Solidity and EVM bytecode for BNB Smart Chain, plus builds for Solana, NEAR, Polkadot, Aptos and Sui. A security check runs on every build. Early tool: no external audit and no production use yet.",
+    "website": "https://solvelang.com",
+    "annotations": "email: admin@solieum.com, company: BITAZURE TECHNOLOGIES PRIVATE LIMITED",
+    "chains": "bsc",
+    "tags": "ALL"
+  },
+  {
+    "category": "Development",
     "groupTitle": "Development Framework",
     "name": "Truffle",
     "desc": "A world class development environment, testing framework and asset pipeline for blockchains using the Ethereum Virtual Machine",
