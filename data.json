@@ -2350,5 +2350,16 @@
     "groupTitle": "",
     "chains": "bsc",
     "tags": "Defi,AI"
+  },
+  {
+    "category": "Infrastructure",
+    "groupTitle": "",
+    "name": "Codono Enterprise",
+    "logo": "https://codono.com/codono-logo.webp",
+    "desc": "Codono Enterprise is self-hosted, white-label crypto exchange software that lets teams launch their own exchange with BNB Chain support built in. It handles BNB and BEP-20 token deposits and withdrawals on BNB Smart Chain, lets operators list BEP-20 tokens, and supports Web3 wallet login. Modules include spot, margin and perpetual futures trading, P2P and staking, with multi-currency wallets, HSM/MPC signer support and cold-wallet separation. Built on Java/Spring Cloud microservices with a Next.js frontend; source code is available depending on the edition.",
+    "website": "https://codono.com/software/crypto-exchange",
+    "annotations": "email: support@codono.com, company: Codono",
+    "chains": "bsc",
+    "tags": "All"
   }
 ]
